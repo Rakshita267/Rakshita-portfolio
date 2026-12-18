@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rakshita S Patil | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fb;
+    color: #263238;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #17365d;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 27px;
+}
+
+header p {
+    color: #dce8f5;
+    font-size: 14px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    max-width: 850px;
+    margin: 25px auto;
+    padding: 0 18px;
+}
+
+/* PROFILE */
+.profile {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile img {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 12px;
+    border: 3px solid #2878b5;
+}
+
+.profile h2 {
+    color: #17365d;
+    font-size: 25px;
+    margin-bottom: 5px;
+}
+
+.profile h3 {
+    font-size: 16px;
+    font-weight: normal;
+    margin-bottom: 8px;
+}
+
+.profile p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+a {
+    color: #2878b5;
+    text-decoration: none;
+}
+
+/* SECTIONS */
+.section {
+    background: white;
+    padding: 22px 25px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+}
+
+.section h2 {
+    color: #17365d;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+/* SKILLS */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills span {
+    background: #eaf2fb;
+    color: #17365d;
+    padding: 7px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+/* PROJECTS */
+.project {
+    padding: 10px 0;
+    border-bottom: 1px solid #eeeeee;
+}
+
+.project:last-child {
+    border-bottom: none;
+}
+
+.project h3 {
+    color: #2878b5;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+/* CERTIFICATES */
+.certificates p {
+    padding: 5px 0;
+}
+
+/* BUTTONS */
+.buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.btn {
+    display: inline-block;
+    background: #2878b5;
+    color: white;
+    padding: 11px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #17365d;
+}
+
+/* FOOTER */
+footer {
+    background: #17365d;
+    color: white;
+    text-align: center;
+    padding: 17px;
+    font-size: 13px;
+}
+
+/* MOBILE */
+@media(max-width: 550px) {
+    .profile {
+        padding: 25px 12px;
+    }
+
+    .profile h2 {
+        font-size: 22px;
+    }
+
+    .section {
+        padding: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>WELCOME TO MY PROFILE</h1>
+    <p>My Personal Portfolio Website</p>
+</header>
+
+<div class="container">
+
+    <!-- PROFILE -->
+    <section class="profile">
+
+        <img src="./photo.jpg" alt="Rakshita S Patil">
+
+        <h2>RAKSHITA S PATIL</h2>
+
+        <h3>Computer Science and Engineering Student</h3>
+
+        <p>Belagavi, Karnataka</p>
+
+        <p>
+            Email:
+            <a href="mailto:rakshitap267@gmail.com">
+                rakshitap267@gmail.com
+            </a>
+        </p>
+
+        <p>Phone: 9353999411</p>
+
+    </section>
+
+   
+   
+
+   
+
+    <!-- RESUME -->
+    <section class="section">
+
+        <h2>MY RESUME</h2>
+
+        <p>View or download my professional resume.</p>
+
+        <div class="buttons">
+
+            <a href="./resume.pdf"
+               target="_blank"
+               class="btn">
+                View Resume
+            </a>
+
+            <a href="./resume.pdf"
+               download="Rakshita_Resume.pdf"
+               class="btn">
+                Download Resume
+            </a>
+
+        </div>
+
+        <div class="buttons">
+
+            <a href="./biodata.html" class="btn">
+                View My Biodata →
+            </a>
+
+        </div>
+
+    </section>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Rakshita S Patil | Personal Portfolio
+</footer>
+
+</body>
+</html>
